@@ -1,0 +1,2310 @@
+{
+  "Git": {
+    "estimated_days": 4,
+    "priority": "High",
+    "topics": [
+      "Version control fundamentals",
+      "Commits and branches",
+      "Merge and pull requests",
+      "GitHub repositories"
+    ],
+    "practice": "Create a GitHub repository and manage multiple branches.",
+    "resource": "https://git-scm.com/book/en/v2"
+  },
+  "SQL": {
+    "estimated_days": 10,
+    "priority": "High",
+    "topics": [
+      "Database fundamentals",
+      "CRUD operations",
+      "Joins and subqueries",
+      "Indexes and normalization"
+    ],
+    "practice": "Create a student management database and write SQL queries.",
+    "resource": "https://www.w3schools.com/sql/"
+  },
+  "REST API": {
+    "estimated_days": 7,
+    "priority": "High",
+    "topics": [
+      "HTTP methods",
+      "REST architecture",
+      "JSON requests and responses",
+      "API authentication",
+      "Status codes"
+    ],
+    "practice": "Build and test a CRUD REST API.",
+    "resource": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+  },
+  "Java": {
+    "estimated_days": 21,
+    "priority": "High",
+    "topics": [
+      "Java fundamentals",
+      "Object oriented programming",
+      "Collections",
+      "Exception handling",
+      "Multithreading"
+    ],
+    "practice": "Build a console-based banking application.",
+    "resource": "https://dev.java/learn/"
+  },
+  "Python": {
+    "estimated_days": 14,
+    "priority": "High",
+    "topics": [
+      "Python fundamentals",
+      "Functions",
+      "Collections",
+      "Object oriented programming",
+      "Exception handling"
+    ],
+    "practice": "Build a Python expense tracker.",
+    "resource": "https://docs.python.org/3/tutorial/"
+  },
+  "TypeScript": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Types and interfaces",
+      "Functions",
+      "Generics",
+      "Type inference"
+    ],
+    "practice": "Convert a JavaScript application into TypeScript.",
+    "resource": "https://www.typescriptlang.org/docs/"
+  },
+  "Responsive Design": {
+    "estimated_days": 5,
+    "priority": "Medium",
+    "topics": [
+      "CSS Flexbox",
+      "CSS Grid",
+      "Media queries",
+      "Mobile-first design"
+    ],
+    "practice": "Build a responsive portfolio website.",
+    "resource": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+  },
+  "React": {
+    "estimated_days": 14,
+    "priority": "High",
+    "topics": [
+      "Components and JSX",
+      "Props and state",
+      "React Hooks",
+      "Routing",
+      "API integration"
+    ],
+    "practice": "Develop a React task management application.",
+    "resource": "https://react.dev/learn"
+  },
+  "Spring Boot": {
+    "estimated_days": 14,
+    "priority": "High",
+    "topics": [
+      "Dependency injection",
+      "REST controllers",
+      "Spring Data JPA",
+      "Spring Security",
+      "Application configuration"
+    ],
+    "practice": "Build a Spring Boot employee management API.",
+    "resource": "https://spring.io/guides"
+  },
+  "Hibernate": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "ORM fundamentals",
+      "Entity mapping",
+      "Relationships",
+      "Transactions",
+      "JPQL"
+    ],
+    "practice": "Develop a database-backed Java application.",
+    "resource": "https://hibernate.org/orm/documentation/"
+  },
+  "Maven": {
+    "estimated_days": 4,
+    "priority": "High",
+    "topics": [
+      "Project structure",
+      "POM configuration",
+      "Dependency management",
+      "Build lifecycle"
+    ],
+    "practice": "Create and package a Java Maven project.",
+    "resource": "https://maven.apache.org/guides/"
+  },
+  "Docker": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Containers and images",
+      "Dockerfile",
+      "Volumes and networking",
+      "Docker Compose"
+    ],
+    "practice": "Containerize a full-stack application.",
+    "resource": "https://docs.docker.com/get-started/"
+  },
+  "Kubernetes": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Pods",
+      "Deployments",
+      "Services",
+      "Scaling",
+      "Configuration management"
+    ],
+    "practice": "Deploy a containerized application to Kubernetes.",
+    "resource": "https://kubernetes.io/docs/tutorials/"
+  },
+  "AWS": {
+    "estimated_days": 14,
+    "priority": "High",
+    "topics": [
+      "Cloud fundamentals",
+      "EC2",
+      "S3",
+      "IAM",
+      "RDS"
+    ],
+    "practice": "Design a secure cloud architecture for a web application.",
+    "resource": "https://aws.amazon.com/training/"
+  },
+  "Linux": {
+    "estimated_days": 10,
+    "priority": "High",
+    "topics": [
+      "Command line",
+      "File permissions",
+      "Process management",
+      "Shell scripting"
+    ],
+    "practice": "Automate file management using shell scripts.",
+    "resource": "https://linuxjourney.com/"
+  },
+  "Machine Learning": {
+    "estimated_days": 21,
+    "priority": "High",
+    "topics": [
+      "Supervised learning",
+      "Unsupervised learning",
+      "Regression",
+      "Classification",
+      "Model evaluation"
+    ],
+    "practice": "Build and evaluate a house price prediction model.",
+    "resource": "https://developers.google.com/machine-learning/crash-course"
+  },
+  "NLP": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Text preprocessing",
+      "Tokenization",
+      "TF-IDF",
+      "Text classification",
+      "Word embeddings"
+    ],
+    "practice": "Build a sentiment analysis application.",
+    "resource": "https://www.nltk.org/book/"
+  },
+  "Scikit-learn": {
+    "estimated_days": 10,
+    "priority": "High",
+    "topics": [
+      "Data preprocessing",
+      "Model training",
+      "Cross-validation",
+      "Evaluation metrics"
+    ],
+    "practice": "Build a classification model using scikit-learn.",
+    "resource": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  "Power BI": {
+    "estimated_days": 10,
+    "priority": "High",
+    "topics": [
+      "Data transformation",
+      "Data modeling",
+      "DAX fundamentals",
+      "Interactive dashboards"
+    ],
+    "practice": "Create a sales analytics dashboard.",
+    "resource": "https://learn.microsoft.com/en-us/training/powerplatform/power-bi"
+  },
+  "Selenium": {
+    "estimated_days": 14,
+    "priority": "High",
+    "topics": [
+      "WebDriver",
+      "Locators",
+      "Waits",
+      "Browser interactions",
+      "Test automation frameworks"
+    ],
+    "practice": "Automate login and checkout scenarios on a demo website.",
+    "resource": "https://www.selenium.dev/documentation/"
+  },
+  "Workflow Automation": {
+    "estimated_days": 7,
+    "priority": "High",
+    "topics": [
+      "Process mapping",
+      "Workflow design",
+      "Conditional execution",
+      "Exception handling",
+      "Automation monitoring"
+    ],
+    "practice": "Automate a document approval workflow.",
+    "resource": "https://www.automationanywhere.com/"
+  },
+  "Figma": {
+    "estimated_days": 7,
+    "priority": "High",
+    "topics": [
+      "Frames and layouts",
+      "Components",
+      "Design systems",
+      "Interactive prototypes"
+    ],
+    "practice": "Design a mobile application prototype.",
+    "resource": "https://help.figma.com/"
+  },
+  "AutoCAD": {
+    "estimated_days": 21,
+    "priority": "High",
+    "topics": [
+      "Drawing fundamentals",
+      "Layers",
+      "Dimensions",
+      "2D drafting",
+      "3D modeling fundamentals"
+    ],
+    "practice": "Create a dimensioned engineering drawing.",
+    "resource": "https://www.autodesk.com/learn"
+  },
+  "Arduino": {
+    "estimated_days": 14,
+    "priority": "High",
+    "topics": [
+      "Microcontroller fundamentals",
+      "Digital and analog signals",
+      "Sensors",
+      "Serial communication"
+    ],
+    "practice": "Build a sensor-based monitoring project.",
+    "resource": "https://docs.arduino.cc/"
+  },
+  "Network Security": {
+    "estimated_days": 14,
+    "priority": "High",
+    "topics": [
+      "Networking fundamentals",
+      "Firewalls",
+      "Encryption fundamentals",
+      "Network monitoring",
+      "Security policies"
+    ],
+    "practice": "Design and secure a simulated local network.",
+    "resource": null
+  },
+  "HTML": {
+    "estimated_days": 5,
+    "priority": "Medium",
+    "topics": [
+      "Semantic elements",
+      "Forms and labels",
+      "Document structure",
+      "Accessible images"
+    ],
+    "practice": "Build an accessible registration form.",
+    "resource": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+  },
+  "CSS": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "Selectors",
+      "Box sizing",
+      "Flexbox",
+      "Grid",
+      "Media queries"
+    ],
+    "practice": "Build a responsive dashboard layout.",
+    "resource": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+  },
+  "JavaScript": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Variables",
+      "Functions",
+      "Arrays",
+      "Promises",
+      "DOM events"
+    ],
+    "practice": "Build a searchable task list.",
+    "resource": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+  },
+  "Angular": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Components",
+      "Templates",
+      "Dependency injection",
+      "Routing",
+      "Forms"
+    ],
+    "practice": "Create a product catalog application.",
+    "resource": "https://angular.dev/"
+  },
+  "Vue.js": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "Reactivity",
+      "Components",
+      "Computed properties",
+      "Routing"
+    ],
+    "practice": "Create a recipe browser.",
+    "resource": "https://vuejs.org/"
+  },
+  "Next.js": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "Routing",
+      "Server rendering",
+      "Data loading",
+      "Deployment"
+    ],
+    "practice": "Build a blog with dynamic routes.",
+    "resource": "https://nextjs.org/docs"
+  },
+  "Node.js": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "Modules",
+      "Asynchronous I/O",
+      "Streams",
+      "HTTP"
+    ],
+    "practice": "Build a file-processing API.",
+    "resource": "https://nodejs.org/docs/latest/api/"
+  },
+  "Express.js": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Routes",
+      "Middleware",
+      "Error handling",
+      "Validation"
+    ],
+    "practice": "Build a CRUD service.",
+    "resource": "https://expressjs.com/"
+  },
+  "Django": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Models",
+      "Views",
+      "Templates",
+      "Forms",
+      "Authentication"
+    ],
+    "practice": "Build a library management app.",
+    "resource": "https://docs.djangoproject.com/"
+  },
+  "FastAPI": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Path operations",
+      "Pydantic models",
+      "Dependencies",
+      "Testing"
+    ],
+    "practice": "Build and test an inventory API.",
+    "resource": "https://fastapi.tiangolo.com/"
+  },
+  "Flask": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Routes",
+      "Templates",
+      "Request context",
+      "Testing"
+    ],
+    "practice": "Build a small expense tracker.",
+    "resource": "https://flask.palletsprojects.com/"
+  },
+  "PostgreSQL": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "Tables",
+      "Joins",
+      "Indexes",
+      "Transactions"
+    ],
+    "practice": "Create a normalized order database.",
+    "resource": "https://www.postgresql.org/docs/"
+  },
+  "MySQL": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "DDL",
+      "Queries",
+      "Indexes",
+      "Transactions",
+      "EXPLAIN"
+    ],
+    "practice": "Design and query a customer database.",
+    "resource": "https://dev.mysql.com/doc/"
+  },
+  "MongoDB": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "Documents",
+      "Queries",
+      "Aggregation",
+      "Indexes"
+    ],
+    "practice": "Build a movie catalog database.",
+    "resource": "https://www.mongodb.com/docs/"
+  },
+  "Redis": {
+    "estimated_days": 5,
+    "priority": "Medium",
+    "topics": [
+      "Keys",
+      "Data types",
+      "Expiration",
+      "Caching"
+    ],
+    "practice": "Implement a cache with expiration.",
+    "resource": "https://redis.io/docs/"
+  },
+  "Pandas": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "DataFrames",
+      "Missing values",
+      "Joins",
+      "Grouping"
+    ],
+    "practice": "Analyze a sample sales CSV.",
+    "resource": "https://pandas.pydata.org/docs/"
+  },
+  "NumPy": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Arrays",
+      "Broadcasting",
+      "Indexing",
+      "Vectorization"
+    ],
+    "practice": "Compute statistics for a numeric dataset.",
+    "resource": "https://numpy.org/doc/"
+  },
+  "Matplotlib": {
+    "estimated_days": 5,
+    "priority": "Medium",
+    "topics": [
+      "Figures",
+      "Axes",
+      "Labels",
+      "Histograms"
+    ],
+    "practice": "Visualize monthly expenses.",
+    "resource": "https://matplotlib.org/stable/"
+  },
+  "PyTorch": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Tensors",
+      "Autograd",
+      "Training loops",
+      "Evaluation"
+    ],
+    "practice": "Train a small image classifier.",
+    "resource": "https://pytorch.org/tutorials/"
+  },
+  "TensorFlow": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Tensors",
+      "Keras models",
+      "Training",
+      "Evaluation"
+    ],
+    "practice": "Build a simple classification model.",
+    "resource": "https://www.tensorflow.org/tutorials"
+  },
+  "OpenCV": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "Image loading",
+      "Color spaces",
+      "Thresholding",
+      "Contours"
+    ],
+    "practice": "Detect shapes in sample images.",
+    "resource": "https://docs.opencv.org/"
+  },
+  "Apache Spark": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "DataFrames",
+      "Transformations",
+      "Actions",
+      "Partitions"
+    ],
+    "practice": "Aggregate a large sample dataset.",
+    "resource": "https://spark.apache.org/docs/latest/"
+  },
+  "Apache Kafka": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "Topics",
+      "Partitions",
+      "Producers",
+      "Consumer groups"
+    ],
+    "practice": "Create a local event streaming demo.",
+    "resource": "https://kafka.apache.org/documentation/"
+  },
+  "Apache Airflow": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "DAGs",
+      "Tasks",
+      "Scheduling",
+      "Retries"
+    ],
+    "practice": "Schedule a daily local ETL pipeline.",
+    "resource": "https://airflow.apache.org/docs/"
+  },
+  "dbt": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Models",
+      "Sources",
+      "Tests",
+      "Documentation"
+    ],
+    "practice": "Create tested warehouse transformations.",
+    "resource": "https://docs.getdbt.com/"
+  },
+  "Terraform": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "Providers",
+      "Resources",
+      "State",
+      "Plan and apply"
+    ],
+    "practice": "Plan a small infrastructure configuration without creating paid resources.",
+    "resource": "https://developer.hashicorp.com/terraform"
+  },
+  "Ansible": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Inventory",
+      "Playbooks",
+      "Modules",
+      "Variables"
+    ],
+    "practice": "Configure a local test machine.",
+    "resource": "https://docs.ansible.com/"
+  },
+  "GitHub Actions": {
+    "estimated_days": 5,
+    "priority": "Medium",
+    "topics": [
+      "Workflows",
+      "Jobs",
+      "Steps",
+      "Secrets"
+    ],
+    "practice": "Run unit tests on every push.",
+    "resource": "https://docs.github.com/actions"
+  },
+  "Jenkins": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Pipelines",
+      "Agents",
+      "Artifacts",
+      "Credentials"
+    ],
+    "practice": "Create a test and build pipeline.",
+    "resource": "https://www.jenkins.io/doc/"
+  },
+  "Prometheus": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Metrics",
+      "Scraping",
+      "PromQL",
+      "Alert rules"
+    ],
+    "practice": "Monitor a local demo API.",
+    "resource": "https://prometheus.io/docs/"
+  },
+  "Grafana": {
+    "estimated_days": 5,
+    "priority": "Medium",
+    "topics": [
+      "Data sources",
+      "Panels",
+      "Queries",
+      "Alerts"
+    ],
+    "practice": "Create a service monitoring dashboard.",
+    "resource": "https://grafana.com/docs/"
+  },
+  "Postman": {
+    "estimated_days": 5,
+    "priority": "Medium",
+    "topics": [
+      "Requests",
+      "Collections",
+      "Variables",
+      "Assertions"
+    ],
+    "practice": "Test a local CRUD API collection.",
+    "resource": "https://learning.postman.com/"
+  },
+  "Playwright": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Locators",
+      "Assertions",
+      "Fixtures",
+      "Browser contexts"
+    ],
+    "practice": "Automate a demo login workflow.",
+    "resource": "https://playwright.dev/docs/intro"
+  },
+  "Cypress": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Commands",
+      "Assertions",
+      "Fixtures",
+      "Network interception"
+    ],
+    "practice": "Test a sample shopping cart.",
+    "resource": "https://docs.cypress.io/"
+  },
+  "Pytest": {
+    "estimated_days": 5,
+    "priority": "Medium",
+    "topics": [
+      "Assertions",
+      "Fixtures",
+      "Parametrization",
+      "Test discovery"
+    ],
+    "practice": "Write tests for a Python utility.",
+    "resource": "https://docs.pytest.org/"
+  },
+  "JUnit": {
+    "estimated_days": 5,
+    "priority": "Medium",
+    "topics": [
+      "Assertions",
+      "Lifecycle",
+      "Parameterized tests"
+    ],
+    "practice": "Test a Java service class.",
+    "resource": "https://junit.org/"
+  },
+  "TestNG": {
+    "estimated_days": 5,
+    "priority": "Medium",
+    "topics": [
+      "Annotations",
+      "Groups",
+      "Data providers",
+      "Suites"
+    ],
+    "practice": "Build a parameterized test suite.",
+    "resource": "https://testng.org/"
+  },
+  "Cucumber": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Gherkin",
+      "Step definitions",
+      "Scenarios",
+      "Hooks"
+    ],
+    "practice": "Write a feature test for registration.",
+    "resource": "https://cucumber.io/docs/"
+  },
+  "Kotlin": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Types",
+      "Null safety",
+      "Classes",
+      "Coroutines"
+    ],
+    "practice": "Build a console task manager.",
+    "resource": "https://kotlinlang.org/docs/"
+  },
+  "Swift": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Types",
+      "Optionals",
+      "Protocols",
+      "Concurrency"
+    ],
+    "practice": "Create a simple data model and utility.",
+    "resource": "https://www.swift.org/documentation/"
+  },
+  "Flutter": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Widgets",
+      "Layouts",
+      "State",
+      "Navigation"
+    ],
+    "practice": "Build a mobile notes application.",
+    "resource": "https://docs.flutter.dev/"
+  },
+  "Dart": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "Types",
+      "Collections",
+      "Classes",
+      "Futures"
+    ],
+    "practice": "Build a command-line quiz.",
+    "resource": "https://dart.dev/guides"
+  },
+  "React Native": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Components",
+      "Styles",
+      "State",
+      "Navigation"
+    ],
+    "practice": "Build a mobile habit tracker.",
+    "resource": "https://reactnative.dev/docs/getting-started"
+  },
+  "Go": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Types",
+      "Interfaces",
+      "Goroutines",
+      "Channels"
+    ],
+    "practice": "Build a concurrent HTTP service.",
+    "resource": "https://go.dev/doc/"
+  },
+  "Rust": {
+    "estimated_days": 21,
+    "priority": "Medium",
+    "topics": [
+      "Ownership",
+      "Borrowing",
+      "Enums",
+      "Traits"
+    ],
+    "practice": "Build a command-line file search tool.",
+    "resource": "https://doc.rust-lang.org/book/"
+  },
+  "C++": {
+    "estimated_days": 21,
+    "priority": "Medium",
+    "topics": [
+      "Types",
+      "RAII",
+      "Containers",
+      "Algorithms"
+    ],
+    "practice": "Build an in-memory contact manager.",
+    "resource": "https://en.cppreference.com/"
+  },
+  "C#": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Types",
+      "Classes",
+      "LINQ",
+      "Async methods"
+    ],
+    "practice": "Build a console budget tracker.",
+    "resource": "https://learn.microsoft.com/dotnet/csharp/"
+  },
+  "ASP.NET": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Controllers",
+      "Dependency injection",
+      "Middleware",
+      "Validation"
+    ],
+    "practice": "Build a validated REST service.",
+    "resource": "https://learn.microsoft.com/aspnet/core/"
+  },
+  "PHP": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Syntax",
+      "Functions",
+      "Forms",
+      "Database access"
+    ],
+    "practice": "Build a small guestbook.",
+    "resource": "https://www.php.net/docs.php"
+  },
+  "Laravel": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Routing",
+      "Controllers",
+      "Eloquent",
+      "Validation"
+    ],
+    "practice": "Build an issue tracker.",
+    "resource": "https://laravel.com/docs"
+  },
+  "Ruby": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Objects",
+      "Blocks",
+      "Collections",
+      "Exceptions"
+    ],
+    "practice": "Build a command-line journal.",
+    "resource": "https://www.ruby-lang.org/en/documentation/"
+  },
+  "Ruby on Rails": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Models",
+      "Controllers",
+      "Routes",
+      "Testing"
+    ],
+    "practice": "Create a simple catalog application.",
+    "resource": "https://guides.rubyonrails.org/"
+  },
+  "Microsoft Azure": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Resource groups",
+      "Identity",
+      "Networking",
+      "Compute"
+    ],
+    "practice": "Draw a secure Azure application architecture.",
+    "resource": "https://learn.microsoft.com/azure/"
+  },
+  "Google Cloud": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Projects",
+      "IAM",
+      "Storage",
+      "Compute"
+    ],
+    "practice": "Plan a cloud-hosted API architecture.",
+    "resource": "https://cloud.google.com/docs"
+  },
+  "Power Apps": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Canvas apps",
+      "Data sources",
+      "Forms",
+      "Validation"
+    ],
+    "practice": "Prototype an internal request form.",
+    "resource": "https://learn.microsoft.com/power-apps/"
+  },
+  "Power Automate": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Triggers",
+      "Actions",
+      "Conditions",
+      "Error handling"
+    ],
+    "practice": "Design a document approval flow.",
+    "resource": "https://learn.microsoft.com/power-automate/"
+  },
+  "Salesforce": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Objects",
+      "Permissions",
+      "Reports",
+      "Automation"
+    ],
+    "practice": "Design a sample customer support workflow.",
+    "resource": "https://trailhead.salesforce.com/"
+  },
+  "ServiceNow": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Tables",
+      "Forms",
+      "Business rules",
+      "Access controls"
+    ],
+    "practice": "Build a sample request workflow in a developer instance.",
+    "resource": "https://developer.servicenow.com/"
+  },
+  "QGIS": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "Layers",
+      "Coordinate systems",
+      "Spatial joins",
+      "Map layouts"
+    ],
+    "practice": "Create a map of open geographic data.",
+    "resource": "https://docs.qgis.org/"
+  },
+  "Blender": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Modeling",
+      "Materials",
+      "Lighting",
+      "Rendering"
+    ],
+    "practice": "Model and render a simple room.",
+    "resource": "https://docs.blender.org/manual/en/latest/"
+  },
+  "Unity": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Scenes",
+      "Components",
+      "Input",
+      "Physics"
+    ],
+    "practice": "Create a small interactive scene.",
+    "resource": "https://docs.unity3d.com/"
+  },
+  "Godot": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Nodes",
+      "Scenes",
+      "Signals",
+      "Scripts"
+    ],
+    "practice": "Build a simple 2D game.",
+    "resource": "https://docs.godotengine.org/"
+  },
+  "KiCad": {
+    "estimated_days": 10,
+    "priority": "Medium",
+    "topics": [
+      "Schematics",
+      "Footprints",
+      "PCB layout",
+      "Design checks"
+    ],
+    "practice": "Design a simple low-voltage circuit board.",
+    "resource": "https://docs.kicad.org/"
+  },
+  "ROS2": {
+    "estimated_days": 14,
+    "priority": "Medium",
+    "topics": [
+      "Nodes",
+      "Topics",
+      "Services",
+      "Launch files"
+    ],
+    "practice": "Simulate a publisher and subscriber.",
+    "resource": "https://docs.ros.org/"
+  },
+  "Raspberry Pi": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Setup",
+      "GPIO",
+      "Python",
+      "Networking"
+    ],
+    "practice": "Create a local sensor reading demo.",
+    "resource": "https://www.raspberrypi.com/documentation/"
+  },
+  "HTML5": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Semantic elements",
+      "Media",
+      "Forms"
+    ],
+    "practice": "Build an accessible media page.",
+    "resource": "https://developer.mozilla.org/"
+  },
+  "CSS3": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Selectors",
+      "Transitions",
+      "Layout"
+    ],
+    "practice": "Build an animated responsive card.",
+    "resource": "https://developer.mozilla.org/"
+  },
+  "Sass": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Variables",
+      "Mixins",
+      "Modules"
+    ],
+    "practice": "Refactor a stylesheet into modules.",
+    "resource": "https://sass-lang.com/documentation/"
+  },
+  "Bootstrap": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Grid",
+      "Utilities",
+      "Components"
+    ],
+    "practice": "Build a responsive landing page.",
+    "resource": "https://getbootstrap.com/docs/"
+  },
+  "Tailwind CSS": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Utilities",
+      "Breakpoints",
+      "Theme"
+    ],
+    "practice": "Build a responsive dashboard.",
+    "resource": "https://tailwindcss.com/docs"
+  },
+  "Material UI": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Theme",
+      "Components",
+      "Accessibility"
+    ],
+    "practice": "Build a themed settings page.",
+    "resource": "https://mui.com/"
+  },
+  "Redux": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Reducers",
+      "Actions",
+      "Selectors"
+    ],
+    "practice": "Build a shopping cart store.",
+    "resource": "https://redux.js.org/"
+  },
+  "Zustand": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Stores",
+      "Selectors",
+      "Actions"
+    ],
+    "practice": "Build a persistent preferences store.",
+    "resource": "https://zustand.docs.pmnd.rs/"
+  },
+  "Vite": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Dev server",
+      "Build",
+      "Environment variables"
+    ],
+    "practice": "Configure a frontend production build.",
+    "resource": "https://vite.dev/"
+  },
+  "Webpack": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Loaders",
+      "Plugins",
+      "Code splitting"
+    ],
+    "practice": "Bundle a small web application.",
+    "resource": "https://webpack.js.org/"
+  },
+  "jQuery": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Selectors",
+      "Events",
+      "DOM updates"
+    ],
+    "practice": "Implement a searchable table.",
+    "resource": "https://jquery.com/"
+  },
+  "Svelte": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Components",
+      "Reactivity",
+      "Bindings"
+    ],
+    "practice": "Build a task list.",
+    "resource": "https://svelte.dev/"
+  },
+  "Nuxt.js": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Routing",
+      "Rendering",
+      "Data fetching"
+    ],
+    "practice": "Build a small blog.",
+    "resource": "https://nuxt.com/"
+  },
+  "Web Components": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Custom elements",
+      "Shadow DOM",
+      "Templates"
+    ],
+    "practice": "Build a reusable rating element.",
+    "resource": "https://developer.mozilla.org/"
+  },
+  "Accessibility": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Keyboard navigation",
+      "Labels",
+      "Contrast"
+    ],
+    "practice": "Audit and repair a form.",
+    "resource": "https://www.w3.org/WAI/"
+  },
+  "Spring MVC": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Controllers",
+      "Binding",
+      "Validation"
+    ],
+    "practice": "Build a validated form controller.",
+    "resource": "https://spring.io/"
+  },
+  "Spring Security": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Authentication",
+      "Authorization",
+      "Filters"
+    ],
+    "practice": "Protect a role-based API.",
+    "resource": "https://spring.io/"
+  },
+  "Spring Framework": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Beans",
+      "Dependency injection",
+      "Transactions"
+    ],
+    "practice": "Build a service with injected dependencies.",
+    "resource": "https://spring.io/"
+  },
+  "JDBC": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Connections",
+      "Prepared statements",
+      "Transactions"
+    ],
+    "practice": "Build a parameterized CRUD program.",
+    "resource": "https://dev.java/"
+  },
+  "JPA": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Entities",
+      "Relationships",
+      "Persistence context"
+    ],
+    "practice": "Map an order and its items.",
+    "resource": "https://jakarta.ee/"
+  },
+  "NestJS": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Modules",
+      "Controllers",
+      "Providers"
+    ],
+    "practice": "Build a validated CRUD API.",
+    "resource": "https://docs.nestjs.com/"
+  },
+  "GraphQL": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Schema",
+      "Queries",
+      "Resolvers"
+    ],
+    "practice": "Build a product query API.",
+    "resource": "https://graphql.org/"
+  },
+  "SOAP": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "XML",
+      "WSDL",
+      "Faults"
+    ],
+    "practice": "Consume a sample SOAP service.",
+    "resource": "https://www.w3.org/"
+  },
+  "Microservices": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Service boundaries",
+      "Communication",
+      "Failure handling"
+    ],
+    "practice": "Split a demo order service into two components.",
+    "resource": "https://microservices.io/"
+  },
+  "WebSocket": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Handshake",
+      "Messages",
+      "Reconnection"
+    ],
+    "practice": "Build a local chat demo.",
+    "resource": "https://developer.mozilla.org/"
+  },
+  "gRPC": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Protocol buffers",
+      "RPC",
+      "Deadlines"
+    ],
+    "practice": "Implement a local typed RPC service.",
+    "resource": "https://grpc.io/docs/"
+  },
+  "JWT": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Claims",
+      "Signatures",
+      "Expiration"
+    ],
+    "practice": "Validate signed test tokens.",
+    "resource": "https://jwt.io/"
+  },
+  "OAuth": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Authorization grants",
+      "Scopes",
+      "PKCE"
+    ],
+    "practice": "Implement a sandbox authorization flow.",
+    "resource": "https://oauth.net/"
+  },
+  "RabbitMQ": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Queues",
+      "Exchanges",
+      "Acknowledgments"
+    ],
+    "practice": "Build a reliable background task queue.",
+    "resource": "https://www.rabbitmq.com/docs"
+  },
+  "Celery": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Tasks",
+      "Workers",
+      "Retries"
+    ],
+    "practice": "Run an asynchronous report task.",
+    "resource": "https://docs.celeryq.dev/"
+  },
+  "Android": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Activities",
+      "Lifecycle",
+      "Permissions"
+    ],
+    "practice": "Build a local notes application.",
+    "resource": "https://developer.android.com/"
+  },
+  "iOS": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Lifecycle",
+      "Navigation",
+      "Persistence"
+    ],
+    "practice": "Build a local checklist application.",
+    "resource": "https://developer.apple.com/"
+  },
+  "SwiftUI": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Views",
+      "State",
+      "Navigation"
+    ],
+    "practice": "Build a settings screen.",
+    "resource": "https://developer.apple.com/xcode/swiftui/"
+  },
+  "Jetpack Compose": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Composables",
+      "State",
+      "Layouts"
+    ],
+    "practice": "Build a searchable list.",
+    "resource": "https://developer.android.com/"
+  },
+  "Expo": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Project setup",
+      "Navigation",
+      "Device APIs"
+    ],
+    "practice": "Build a cross-platform notes demo.",
+    "resource": "https://docs.expo.dev/"
+  },
+  "SQLite": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Tables",
+      "Transactions",
+      "Indexes"
+    ],
+    "practice": "Build a local expense database.",
+    "resource": "https://sqlite.org/"
+  },
+  "Oracle Database": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "SQL",
+      "Transactions",
+      "Execution plans"
+    ],
+    "practice": "Create a sample inventory schema.",
+    "resource": "https://docs.oracle.com/"
+  },
+  "Microsoft SQL Server": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "T-SQL",
+      "Indexes",
+      "Transactions"
+    ],
+    "practice": "Build a reporting query.",
+    "resource": "https://learn.microsoft.com/"
+  },
+  "Cassandra": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Partition keys",
+      "Replication",
+      "Query modeling"
+    ],
+    "practice": "Design a time-series table.",
+    "resource": "https://cassandra.apache.org/"
+  },
+  "DynamoDB": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Partition keys",
+      "Sort keys",
+      "Indexes"
+    ],
+    "practice": "Model a task collection in a local sandbox.",
+    "resource": "https://docs.aws.amazon.com/"
+  },
+  "MariaDB": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "SQL",
+      "Indexes",
+      "Backup"
+    ],
+    "practice": "Create and restore a sample database.",
+    "resource": "https://mariadb.com/kb/"
+  },
+  "Firebase": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Authentication",
+      "Security rules",
+      "Emulators"
+    ],
+    "practice": "Build a local authenticated notes demo.",
+    "resource": "https://firebase.google.com/docs"
+  },
+  "Neo4j": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Nodes",
+      "Relationships",
+      "Cypher"
+    ],
+    "practice": "Query a sample social graph.",
+    "resource": "https://neo4j.com/docs/"
+  },
+  "Elasticsearch": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Mappings",
+      "Queries",
+      "Analyzers"
+    ],
+    "practice": "Index and search sample articles.",
+    "resource": "https://www.elastic.co/guide/"
+  },
+  "DuckDB": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "SQL",
+      "Parquet",
+      "Aggregation"
+    ],
+    "practice": "Analyze a local CSV dataset.",
+    "resource": "https://duckdb.org/docs/"
+  },
+  "Supabase": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Tables",
+      "Authentication",
+      "Row-level security"
+    ],
+    "practice": "Build an ownership-protected task table.",
+    "resource": "https://supabase.com/docs"
+  },
+  "Database Design": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Keys",
+      "Normalization",
+      "Relationships"
+    ],
+    "practice": "Design a library schema.",
+    "resource": "https://www.postgresql.org/docs/"
+  },
+  "Stored Procedures": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Parameters",
+      "Transactions",
+      "Error handling"
+    ],
+    "practice": "Implement an inventory update routine.",
+    "resource": "https://dev.mysql.com/doc/"
+  },
+  "PL/SQL": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Blocks",
+      "Cursors",
+      "Exceptions"
+    ],
+    "practice": "Write a sample reporting procedure.",
+    "resource": "https://docs.oracle.com/"
+  },
+  "T-SQL": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Joins",
+      "Window functions",
+      "Procedures"
+    ],
+    "practice": "Write a sales ranking query.",
+    "resource": "https://learn.microsoft.com/"
+  },
+  "Deep Learning": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Neural networks",
+      "Loss functions",
+      "Regularization"
+    ],
+    "practice": "Train a small image classifier.",
+    "resource": "https://pytorch.org/tutorials/"
+  },
+  "Computer Vision": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Image transforms",
+      "Features",
+      "Evaluation"
+    ],
+    "practice": "Build an image classification baseline.",
+    "resource": "https://docs.opencv.org/"
+  },
+  "Generative AI": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Model capabilities",
+      "Evaluation",
+      "Grounding"
+    ],
+    "practice": "Evaluate a small text generation demo.",
+    "resource": "https://huggingface.co/learn"
+  },
+  "Large Language Models": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Tokenization",
+      "Context",
+      "Inference"
+    ],
+    "practice": "Compare outputs on a fixed evaluation set.",
+    "resource": "https://huggingface.co/learn"
+  },
+  "RAG": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Chunking",
+      "Retrieval",
+      "Grounded answers"
+    ],
+    "practice": "Build a local document retrieval demo.",
+    "resource": "https://docs.llamaindex.ai/"
+  },
+  "Prompt Engineering": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Instructions",
+      "Examples",
+      "Evaluation"
+    ],
+    "practice": "Compare prompts against a test set.",
+    "resource": "https://huggingface.co/learn"
+  },
+  "LangChain": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Models",
+      "Retrievers",
+      "Chains"
+    ],
+    "practice": "Build a document question-answering prototype.",
+    "resource": "https://docs.langchain.com/"
+  },
+  "LlamaIndex": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Documents",
+      "Indexes",
+      "Retrieval"
+    ],
+    "practice": "Index a small public document collection.",
+    "resource": "https://docs.llamaindex.ai/"
+  },
+  "Hugging Face": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Tokenizers",
+      "Models",
+      "Datasets"
+    ],
+    "practice": "Run a pretrained classifier locally.",
+    "resource": "https://huggingface.co/learn"
+  },
+  "Transformers": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Attention",
+      "Tokenization",
+      "Fine tuning"
+    ],
+    "practice": "Evaluate a pretrained text model.",
+    "resource": "https://huggingface.co/docs/transformers/"
+  },
+  "NLTK": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Corpora",
+      "Tokenization",
+      "Tagging"
+    ],
+    "practice": "Analyze a sample text corpus.",
+    "resource": "https://www.nltk.org/book/"
+  },
+  "spaCy": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Pipelines",
+      "Entities",
+      "Linguistic features"
+    ],
+    "practice": "Extract entities from sample articles.",
+    "resource": "https://spacy.io/usage"
+  },
+  "Keras": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Layers",
+      "Training",
+      "Callbacks"
+    ],
+    "practice": "Train a small neural network.",
+    "resource": "https://keras.io/"
+  },
+  "ONNX": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Export",
+      "Operators",
+      "Inference"
+    ],
+    "practice": "Export and compare a small model.",
+    "resource": "https://onnx.ai/"
+  },
+  "FAISS": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Vectors",
+      "Similarity",
+      "Indexes"
+    ],
+    "practice": "Search a set of document embeddings.",
+    "resource": "https://faiss.ai/"
+  },
+  "Vector Databases": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Embeddings",
+      "Indexing",
+      "Metadata filters"
+    ],
+    "practice": "Build a similarity search benchmark.",
+    "resource": "https://www.pinecone.io/learn/"
+  },
+  "SciPy": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Optimization",
+      "Statistics",
+      "Linear algebra"
+    ],
+    "practice": "Fit a curve to sample measurements.",
+    "resource": "https://docs.scipy.org/"
+  },
+  "Seaborn": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Distributions",
+      "Relationships",
+      "Categorical plots"
+    ],
+    "practice": "Visualize a public dataset.",
+    "resource": "https://seaborn.pydata.org/"
+  },
+  "Plotly": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Interactive charts",
+      "Axes",
+      "Hover data"
+    ],
+    "practice": "Build an interactive sales chart.",
+    "resource": "https://plotly.com/python/"
+  },
+  "Jupyter Notebook": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Cells",
+      "Markdown",
+      "Reproducibility"
+    ],
+    "practice": "Create a reproducible analysis notebook.",
+    "resource": "https://jupyter.org/"
+  },
+  "XGBoost": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Trees",
+      "Regularization",
+      "Validation"
+    ],
+    "practice": "Train and evaluate a tabular classifier.",
+    "resource": "https://xgboost.readthedocs.io/"
+  },
+  "LightGBM": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Boosting",
+      "Categorical features",
+      "Validation"
+    ],
+    "practice": "Compare a boosted model with a baseline.",
+    "resource": "https://lightgbm.readthedocs.io/"
+  },
+  "CatBoost": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Categorical encoding",
+      "Training",
+      "Evaluation"
+    ],
+    "practice": "Train a model on mixed tabular features.",
+    "resource": "https://catboost.ai/"
+  },
+  "Statistics": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Distributions",
+      "Sampling",
+      "Confidence intervals"
+    ],
+    "practice": "Estimate a mean and uncertainty from sample data.",
+    "resource": "https://www.itl.nist.gov/div898/handbook/"
+  },
+  "Data Visualization": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Chart selection",
+      "Scales",
+      "Accessibility"
+    ],
+    "practice": "Create a clear exploratory report.",
+    "resource": "https://matplotlib.org/"
+  },
+  "Data Cleaning": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Missing values",
+      "Duplicates",
+      "Type validation"
+    ],
+    "practice": "Clean and document a messy CSV.",
+    "resource": "https://pandas.pydata.org/docs/"
+  },
+  "Feature Engineering": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Encoding",
+      "Scaling",
+      "Leakage prevention"
+    ],
+    "practice": "Build a preprocessing pipeline.",
+    "resource": "https://scikit-learn.org/"
+  },
+  "Time Series Analysis": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Trend",
+      "Seasonality",
+      "Temporal validation"
+    ],
+    "practice": "Forecast a public monthly series.",
+    "resource": "https://otexts.com/fpp3/"
+  },
+  "Microsoft Excel": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Formulas",
+      "Pivot tables",
+      "Charts"
+    ],
+    "practice": "Build a monthly expense workbook.",
+    "resource": "https://support.microsoft.com/excel"
+  },
+  "Tableau": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Dimensions",
+      "Measures",
+      "Dashboards"
+    ],
+    "practice": "Build a public-data dashboard.",
+    "resource": "https://www.tableau.com/learn"
+  },
+  "Power Query": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Import",
+      "Transform",
+      "Merge"
+    ],
+    "practice": "Combine monthly CSV files.",
+    "resource": "https://learn.microsoft.com/power-query/"
+  },
+  "DAX": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Measures",
+      "Filter context",
+      "Time intelligence"
+    ],
+    "practice": "Create a year-to-date measure.",
+    "resource": "https://learn.microsoft.com/dax/"
+  },
+  "Google Sheets": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Formulas",
+      "Filters",
+      "Pivot tables"
+    ],
+    "practice": "Build a shared sample budget.",
+    "resource": "https://support.google.com/docs/"
+  },
+  "PySpark": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "DataFrames",
+      "Joins",
+      "Partitions"
+    ],
+    "practice": "Aggregate a sample dataset.",
+    "resource": "https://spark.apache.org/docs/"
+  },
+  "Apache Hadoop": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "HDFS",
+      "MapReduce",
+      "Resource management"
+    ],
+    "practice": "Run a local word count example.",
+    "resource": "https://hadoop.apache.org/"
+  },
+  "Apache Flink": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Streams",
+      "Windows",
+      "State"
+    ],
+    "practice": "Aggregate simulated event streams.",
+    "resource": "https://flink.apache.org/"
+  },
+  "Apache Beam": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Pipelines",
+      "Transforms",
+      "Windowing"
+    ],
+    "practice": "Build a local batch pipeline.",
+    "resource": "https://beam.apache.org/"
+  },
+  "Apache Hive": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Tables",
+      "Partitions",
+      "HiveQL"
+    ],
+    "practice": "Query a partitioned sample dataset.",
+    "resource": "https://hive.apache.org/"
+  },
+  "Snowflake": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Warehouses",
+      "Stages",
+      "SQL"
+    ],
+    "practice": "Design a sample analytics warehouse.",
+    "resource": "https://docs.snowflake.com/"
+  },
+  "Databricks": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Notebooks",
+      "Spark",
+      "Delta tables"
+    ],
+    "practice": "Build a sample data transformation.",
+    "resource": "https://docs.databricks.com/"
+  },
+  "BigQuery": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "SQL",
+      "Partitioning",
+      "Cost controls"
+    ],
+    "practice": "Query a small public dataset with cost limits.",
+    "resource": "https://cloud.google.com/bigquery/docs"
+  },
+  "ETL": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Extraction",
+      "Validation",
+      "Loading"
+    ],
+    "practice": "Build a CSV-to-database pipeline.",
+    "resource": "https://airflow.apache.org/docs/"
+  },
+  "Delta Lake": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Transactions",
+      "Schema enforcement",
+      "Time travel"
+    ],
+    "practice": "Create and update a local Delta table.",
+    "resource": "https://docs.delta.io/"
+  },
+  "Azure Data Factory": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Pipelines",
+      "Datasets",
+      "Triggers"
+    ],
+    "practice": "Design a sample ingestion pipeline.",
+    "resource": "https://learn.microsoft.com/azure/data-factory/"
+  },
+  "AWS Glue": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Catalog",
+      "Jobs",
+      "Crawlers"
+    ],
+    "practice": "Design a sample catalog and transformation.",
+    "resource": "https://docs.aws.amazon.com/glue/"
+  },
+  "Docker Compose": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Services",
+      "Networks",
+      "Volumes"
+    ],
+    "practice": "Run a local API and database together.",
+    "resource": "https://docs.docker.com/compose/"
+  },
+  "Helm": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Charts",
+      "Values",
+      "Templates"
+    ],
+    "practice": "Package a sample Kubernetes deployment.",
+    "resource": "https://helm.sh/docs/"
+  },
+  "Argo CD": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "GitOps",
+      "Sync",
+      "Health"
+    ],
+    "practice": "Deploy a sample application to a local cluster.",
+    "resource": "https://argo-cd.readthedocs.io/"
+  },
+  "Nginx": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Reverse proxy",
+      "Static files",
+      "Configuration"
+    ],
+    "practice": "Proxy a local web service.",
+    "resource": "https://nginx.org/en/docs/"
+  },
+  "OpenTelemetry": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Traces",
+      "Metrics",
+      "Context propagation"
+    ],
+    "practice": "Instrument a local HTTP service.",
+    "resource": "https://opentelemetry.io/docs/"
+  },
+  "MLflow": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Experiments",
+      "Artifacts",
+      "Model tracking"
+    ],
+    "practice": "Track two local model runs.",
+    "resource": "https://mlflow.org/docs/"
+  },
+  "Mockito": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Mocks",
+      "Stubbing",
+      "Verification"
+    ],
+    "practice": "Test a service with a fake dependency.",
+    "resource": "https://site.mockito.org/"
+  },
+  "Jest": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Assertions",
+      "Mocks",
+      "Async tests"
+    ],
+    "practice": "Test a JavaScript utility module.",
+    "resource": "https://jestjs.io/"
+  },
+  "Vitest": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Test setup",
+      "Assertions",
+      "Mocking"
+    ],
+    "practice": "Test a Vite application utility.",
+    "resource": "https://vitest.dev/"
+  },
+  "Appium": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Sessions",
+      "Locators",
+      "Waits"
+    ],
+    "practice": "Automate a local mobile demo.",
+    "resource": "https://appium.io/docs/"
+  },
+  "REST Assured": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Requests",
+      "Assertions",
+      "Authentication"
+    ],
+    "practice": "Test a local CRUD API.",
+    "resource": "https://rest-assured.io/"
+  },
+  "JMeter": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Thread groups",
+      "Samplers",
+      "Reports"
+    ],
+    "practice": "Load test your own local demo service.",
+    "resource": "https://jmeter.apache.org/"
+  },
+  "Robot Framework": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Keywords",
+      "Variables",
+      "Suites"
+    ],
+    "practice": "Create a small acceptance test suite.",
+    "resource": "https://robotframework.org/"
+  },
+  "Manual Testing": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Test cases",
+      "Boundaries",
+      "Defect reports"
+    ],
+    "practice": "Write a test plan for a login page.",
+    "resource": "https://www.istqb.org/"
+  },
+  "API Testing": {
+    "estimated_days": 7,
+    "priority": "Medium",
+    "topics": [
+      "Status codes",
+      "Schemas",
+      "Negative tests"
+    ],
+    "practice": "Test invalid inputs and ownership checks on a local API.",
+    "resource": "https://learning.postman.com/"
+  }
+}

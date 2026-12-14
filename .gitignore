@@ -1,0 +1,71 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.p12
+secrets.json
+credentials.json
+application-local.properties
+application-secret.properties
+
+# React and Node.js
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+coverage/
+
+# Java and Spring Boot
+target/
+*.class
+*.jar
+*.war
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# IDE configuration
+.vscode/
+.idea/
+.settings/
+.classpath
+.project
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Personal resumes and analysis results
+*.pdf
+uploads/
+analysis_result.json
+
+# Backup files
+*_backup.*
+*.bak
+*.tmp
+
+# Database backups
+*.dump
+*.sql.gz
+
+# AI dataset backups
+dataset_backup/
+dataset_backup_*/

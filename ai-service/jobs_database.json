@@ -1,0 +1,1417 @@
+[
+  {
+    "id": 1,
+    "title": "Java Backend Developer",
+    "category": "Software Development",
+    "description": "Develop scalable backend applications using Java, Spring Boot, REST APIs, relational databases and microservices.",
+    "required_skills": [
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "REST API",
+      "Hibernate",
+      "Git",
+      "Maven"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Python Backend Developer",
+    "category": "Software Development",
+    "description": "Build backend applications, REST APIs and database integrations using Python and modern web frameworks.",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "Django",
+      "SQL",
+      "REST API",
+      "Git",
+      "Docker"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Frontend Developer",
+    "category": "Software Development",
+    "description": "Develop responsive and interactive user interfaces using modern JavaScript frameworks and web technologies.",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "Git",
+      "Responsive Design"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "MERN Stack Developer",
+    "category": "Software Development",
+    "description": "Develop full-stack web applications using MongoDB, Express.js, React and Node.js.",
+    "required_skills": [
+      "MongoDB",
+      "Express.js",
+      "React",
+      "Node.js",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Full Stack Developer",
+    "category": "Software Development",
+    "description": "Develop complete web applications covering frontend interfaces, backend APIs and database management.",
+    "required_skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React",
+      "REST API",
+      "SQL",
+      "Git",
+      "Node.js"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Software Development Engineer",
+    "category": "Software Development",
+    "description": "Design and develop reliable software solutions using programming, algorithms and software engineering principles.",
+    "required_skills": [
+      "Java",
+      "Data Structures",
+      "Algorithms",
+      "Object Oriented Programming",
+      "Git",
+      "System Design",
+      "SQL"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Machine Learning Engineer",
+    "category": "Artificial Intelligence",
+    "description": "Develop, evaluate and deploy machine learning models for intelligent applications.",
+    "required_skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-learn",
+      "NumPy",
+      "Pandas",
+      "Statistics",
+      "TensorFlow"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "AI Engineer",
+    "category": "Artificial Intelligence",
+    "description": "Build intelligent applications using deep learning, natural language processing and generative AI.",
+    "required_skills": [
+      "Python",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "NLP",
+      "PyTorch",
+      "Generative AI",
+      "FastAPI"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Generative AI Developer",
+    "category": "Artificial Intelligence",
+    "description": "Develop applications powered by large language models, AI agents and retrieval augmented generation.",
+    "required_skills": [
+      "Python",
+      "Large Language Models",
+      "LangChain",
+      "RAG",
+      "Prompt Engineering",
+      "Vector Databases",
+      "FastAPI"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Data Scientist",
+    "category": "Data Science",
+    "description": "Analyze complex datasets, develop predictive models and communicate insights through visualization.",
+    "required_skills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Statistics",
+      "Machine Learning",
+      "SQL",
+      "Matplotlib"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Data Analyst",
+    "category": "Data Analytics",
+    "description": "Analyze business data, create reports and build dashboards to support decision making.",
+    "required_skills": [
+      "SQL",
+      "Microsoft Excel",
+      "Power BI",
+      "Python",
+      "Data Visualization",
+      "Statistics"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Data Engineer",
+    "category": "Data Engineering",
+    "description": "Develop data pipelines, data warehouses and scalable data processing systems.",
+    "required_skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Apache Kafka",
+      "ETL",
+      "Apache Airflow",
+      "Data Warehousing"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Cloud Engineer",
+    "category": "Cloud Computing",
+    "description": "Deploy, configure and maintain cloud infrastructure and scalable cloud services.",
+    "required_skills": [
+      "AWS",
+      "Linux",
+      "Docker",
+      "Terraform",
+      "Networking",
+      "Cloud Architecture"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "DevOps Engineer",
+    "category": "Cloud and DevOps",
+    "description": "Automate software deployment, infrastructure provisioning and continuous integration pipelines.",
+    "required_skills": [
+      "Docker",
+      "Kubernetes",
+      "Jenkins",
+      "Git",
+      "Linux",
+      "CI/CD",
+      "Terraform",
+      "Ansible"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "QA Automation Engineer",
+    "category": "Software Testing",
+    "description": "Develop automated test frameworks and validate web applications and APIs.",
+    "required_skills": [
+      "Java",
+      "Selenium",
+      "TestNG",
+      "Cucumber",
+      "Postman",
+      "Automation Testing",
+      "Maven"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Manual Software Tester",
+    "category": "Software Testing",
+    "description": "Design test cases, identify software defects and perform functional and regression testing.",
+    "required_skills": [
+      "Manual Testing",
+      "Functional Testing",
+      "Regression Testing",
+      "Test Case Design",
+      "Jira",
+      "SQL"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Cybersecurity Analyst",
+    "category": "Cybersecurity",
+    "description": "Monitor security threats, assess vulnerabilities and protect organizational systems.",
+    "required_skills": [
+      "Cybersecurity",
+      "Network Security",
+      "SIEM",
+      "Wireshark",
+      "Incident Response",
+      "Linux"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Penetration Tester",
+    "category": "Cybersecurity",
+    "description": "Perform authorized security assessments and identify application and network vulnerabilities.",
+    "required_skills": [
+      "Ethical Hacking",
+      "Penetration Testing",
+      "Nmap",
+      "Burp Suite",
+      "OWASP",
+      "Kali Linux"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Network Engineer",
+    "category": "Networking",
+    "description": "Configure and maintain computer networks, routing, switching and network security.",
+    "required_skills": [
+      "TCP/IP",
+      "DNS",
+      "Routing",
+      "Switching",
+      "Cisco",
+      "CCNA",
+      "Network Security"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Android Developer",
+    "category": "Mobile Development",
+    "description": "Develop native mobile applications for the Android platform.",
+    "required_skills": [
+      "Java",
+      "Kotlin",
+      "Android",
+      "Android Studio",
+      "REST API",
+      "Firebase"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Flutter Developer",
+    "category": "Mobile Development",
+    "description": "Create cross-platform mobile applications using Flutter and Dart.",
+    "required_skills": [
+      "Flutter",
+      "Dart",
+      "Firebase",
+      "REST API",
+      "Git",
+      "UI Design"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "UI UX Designer",
+    "category": "Design",
+    "description": "Design accessible digital experiences, prototypes and user interfaces.",
+    "required_skills": [
+      "Figma",
+      "Wireframing",
+      "Prototyping",
+      "User Research",
+      "UI Design",
+      "UX Design"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "RPA Developer",
+    "category": "Automation",
+    "description": "Automate repetitive business processes using robotic process automation platforms.",
+    "required_skills": [
+      "RPA",
+      "Automation Anywhere",
+      "Process Automation",
+      "Workflow Automation",
+      "SQL"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "ServiceNow Developer",
+    "category": "Enterprise Platforms",
+    "description": "Develop enterprise workflows and service management applications on ServiceNow.",
+    "required_skills": [
+      "ServiceNow",
+      "JavaScript",
+      "ITSM",
+      "REST API",
+      "Workflow Automation"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Embedded Systems Engineer",
+    "category": "Electronics Engineering",
+    "description": "Develop firmware and software for microcontrollers and embedded devices.",
+    "required_skills": [
+      "C",
+      "Embedded C",
+      "Microcontrollers",
+      "RTOS",
+      "UART",
+      "SPI",
+      "Firmware Development"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "VLSI Design Engineer",
+    "category": "Electronics Engineering",
+    "description": "Design and verify digital integrated circuits and semiconductor systems.",
+    "required_skills": [
+      "Verilog",
+      "VHDL",
+      "FPGA",
+      "VLSI",
+      "Digital Electronics",
+      "Cadence"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "IoT Engineer",
+    "category": "Electronics and IoT",
+    "description": "Develop connected devices and intelligent sensor-based applications.",
+    "required_skills": [
+      "Python",
+      "Arduino",
+      "Raspberry Pi",
+      "ESP32",
+      "MQTT",
+      "Internet of Things"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Mechanical Design Engineer",
+    "category": "Mechanical Engineering",
+    "description": "Design mechanical components and perform engineering simulations and product development.",
+    "required_skills": [
+      "AutoCAD",
+      "SolidWorks",
+      "CATIA",
+      "ANSYS",
+      "CAD",
+      "GD&T"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Civil Design Engineer",
+    "category": "Civil Engineering",
+    "description": "Develop structural designs, construction models and engineering plans.",
+    "required_skills": [
+      "AutoCAD",
+      "Revit",
+      "STAAD.Pro",
+      "ETABS",
+      "Structural Analysis",
+      "BIM"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Robotics Engineer",
+    "category": "Robotics",
+    "description": "Develop robotic systems using programming, sensors, control systems and automation.",
+    "required_skills": [
+      "Python",
+      "C++",
+      "ROS",
+      "Robot Kinematics",
+      "Control Systems",
+      "Computer Vision"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Angular Developer",
+    "category": "Software Development",
+    "description": "Build reactive enterprise web interfaces.",
+    "required_skills": [
+      "Angular",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "RxJS",
+      "REST API"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Vue Developer",
+    "category": "Software Development",
+    "description": "Build component-based web applications.",
+    "required_skills": [
+      "Vue.js",
+      "JavaScript",
+      "Pinia",
+      "HTML",
+      "CSS",
+      "REST API"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "React Developer",
+    "category": "Software Development",
+    "description": "Develop reusable interactive UI components.",
+    "required_skills": [
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "Redux"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Next.js Developer",
+    "category": "Software Development",
+    "description": "Build server-rendered web applications.",
+    "required_skills": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "REST API"
+    ]
+  },
+  {
+    "id": 35,
+    "title": ".NET Developer",
+    "category": "Software Development",
+    "description": "Develop business applications on .NET.",
+    "required_skills": [
+      "C#",
+      "ASP.NET",
+      ".NET",
+      "SQL",
+      "Entity Framework Core",
+      "REST API"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "PHP Developer",
+    "category": "Software Development",
+    "description": "Develop server-side web applications.",
+    "required_skills": [
+      "PHP",
+      "Laravel",
+      "MySQL",
+      "HTML",
+      "CSS",
+      "Git"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Ruby Developer",
+    "category": "Software Development",
+    "description": "Build database-backed web services.",
+    "required_skills": [
+      "Ruby",
+      "Ruby on Rails",
+      "PostgreSQL",
+      "REST API",
+      "RSpec",
+      "Git"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Go Developer",
+    "category": "Software Development",
+    "description": "Develop concurrent network services.",
+    "required_skills": [
+      "Go",
+      "REST API",
+      "Concurrency",
+      "Docker",
+      "SQL",
+      "Git"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Rust Developer",
+    "category": "Software Development",
+    "description": "Build reliable systems software.",
+    "required_skills": [
+      "Rust",
+      "Memory Management",
+      "Concurrency",
+      "Cargo",
+      "Git",
+      "Linux"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "C++ Developer",
+    "category": "Software Development",
+    "description": "Develop performance-sensitive software.",
+    "required_skills": [
+      "C++",
+      "Data Structures",
+      "Algorithms",
+      "CMake",
+      "GDB",
+      "Git"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Node.js Developer",
+    "category": "Software Development",
+    "description": "Build asynchronous backend services.",
+    "required_skills": [
+      "Node.js",
+      "Express.js",
+      "JavaScript",
+      "REST API",
+      "PostgreSQL",
+      "Git"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Django Developer",
+    "category": "Software Development",
+    "description": "Develop database-backed Python websites.",
+    "required_skills": [
+      "Python",
+      "Django",
+      "PostgreSQL",
+      "REST API",
+      "HTML",
+      "Git"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "FastAPI Developer",
+    "category": "Software Development",
+    "description": "Build validated Python APIs.",
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "Pydantic",
+      "SQL",
+      "REST API",
+      "Pytest"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "API Integration Engineer",
+    "category": "Software Development",
+    "description": "Connect applications through service interfaces.",
+    "required_skills": [
+      "REST API",
+      "SOAP",
+      "GraphQL",
+      "OAuth",
+      "Postman",
+      "JSON"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Platform Engineer",
+    "category": "Cloud and DevOps",
+    "description": "Build shared developer infrastructure.",
+    "required_skills": [
+      "Kubernetes",
+      "Terraform",
+      "Docker",
+      "GitHub Actions",
+      "Linux",
+      "Prometheus"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Site Reliability Engineer",
+    "category": "Cloud and DevOps",
+    "description": "Improve service reliability and observability.",
+    "required_skills": [
+      "Linux",
+      "Python",
+      "Kubernetes",
+      "Prometheus",
+      "Grafana",
+      "Incident Response"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Build Engineer",
+    "category": "Cloud and DevOps",
+    "description": "Maintain reproducible build pipelines.",
+    "required_skills": [
+      "Maven",
+      "Gradle",
+      "Jenkins",
+      "Git",
+      "CI/CD",
+      "Bash"
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Release Engineer",
+    "category": "Cloud and DevOps",
+    "description": "Coordinate reliable software releases.",
+    "required_skills": [
+      "Git",
+      "CI/CD",
+      "Docker",
+      "GitHub Actions",
+      "Semantic Versioning",
+      "Change Management"
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Azure Engineer",
+    "category": "Cloud Computing",
+    "description": "Operate Azure infrastructure.",
+    "required_skills": [
+      "Microsoft Azure",
+      "Azure Functions",
+      "Azure Kubernetes Service",
+      "Terraform",
+      "Networking",
+      "Linux"
+    ]
+  },
+  {
+    "id": 50,
+    "title": "GCP Engineer",
+    "category": "Cloud Computing",
+    "description": "Build Google Cloud solutions.",
+    "required_skills": [
+      "Google Cloud",
+      "Google Cloud Run",
+      "BigQuery",
+      "Terraform",
+      "Cloud Functions",
+      "Networking"
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Cloud Security Engineer",
+    "category": "Cybersecurity",
+    "description": "Secure cloud infrastructure and access.",
+    "required_skills": [
+      "Cloud Security",
+      "AWS IAM",
+      "Terraform",
+      "Network Security",
+      "Identity Management",
+      "Incident Response"
+    ]
+  },
+  {
+    "id": 52,
+    "title": "FinOps Analyst",
+    "category": "Cloud Computing",
+    "description": "Analyze and optimize cloud expenditure.",
+    "required_skills": [
+      "Cloud Computing",
+      "Microsoft Excel",
+      "SQL",
+      "Cost Allocation",
+      "Budget Forecasting",
+      "Data Visualization"
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Database Administrator",
+    "category": "Data Engineering",
+    "description": "Maintain database availability and recovery.",
+    "required_skills": [
+      "Database Administration",
+      "SQL",
+      "PostgreSQL",
+      "Backup and Recovery",
+      "Replication",
+      "Linux"
+    ]
+  },
+  {
+    "id": 54,
+    "title": "MySQL DBA",
+    "category": "Data Engineering",
+    "description": "Operate and tune MySQL databases.",
+    "required_skills": [
+      "MySQL",
+      "SQL",
+      "Database Administration",
+      "Replication",
+      "Backup and Recovery",
+      "Performance Tuning"
+    ]
+  },
+  {
+    "id": 55,
+    "title": "PostgreSQL Developer",
+    "category": "Data Engineering",
+    "description": "Design relational database solutions.",
+    "required_skills": [
+      "PostgreSQL",
+      "SQL",
+      "Database Design",
+      "Stored Procedures",
+      "Performance Tuning",
+      "Git"
+    ]
+  },
+  {
+    "id": 56,
+    "title": "Analytics Engineer",
+    "category": "Data Engineering",
+    "description": "Transform warehouse data into trusted analytical models.",
+    "required_skills": [
+      "dbt",
+      "SQL",
+      "Data Modeling",
+      "Data Warehousing",
+      "Snowflake",
+      "Git"
+    ]
+  },
+  {
+    "id": 57,
+    "title": "ETL Developer",
+    "category": "Data Engineering",
+    "description": "Develop and monitor data integration workflows.",
+    "required_skills": [
+      "ETL",
+      "SQL",
+      "Python",
+      "Informatica",
+      "Data Pipelines",
+      "Data Warehousing"
+    ]
+  },
+  {
+    "id": 58,
+    "title": "Streaming Data Engineer",
+    "category": "Data Engineering",
+    "description": "Develop real-time data processing systems.",
+    "required_skills": [
+      "Apache Kafka",
+      "Apache Flink",
+      "Apache Spark",
+      "Python",
+      "SQL",
+      "Data Pipelines"
+    ]
+  },
+  {
+    "id": 59,
+    "title": "BI Developer",
+    "category": "Data Analytics",
+    "description": "Develop business intelligence reports.",
+    "required_skills": [
+      "Power BI",
+      "DAX",
+      "Power Query",
+      "SQL",
+      "Data Modeling",
+      "Dashboard Development"
+    ]
+  },
+  {
+    "id": 60,
+    "title": "Tableau Developer",
+    "category": "Data Analytics",
+    "description": "Develop interactive visual analytics.",
+    "required_skills": [
+      "Tableau",
+      "SQL",
+      "Data Visualization",
+      "Statistics",
+      "Data Modeling",
+      "Dashboard Development"
+    ]
+  },
+  {
+    "id": 61,
+    "title": "Business Analyst",
+    "category": "Data Analytics",
+    "description": "Translate business requirements into solutions.",
+    "required_skills": [
+      "Business Analysis",
+      "Requirements Analysis",
+      "Microsoft Excel",
+      "SQL",
+      "Process Mapping",
+      "Agile"
+    ]
+  },
+  {
+    "id": 62,
+    "title": "Product Analyst",
+    "category": "Data Analytics",
+    "description": "Measure product usage and experiments.",
+    "required_skills": [
+      "SQL",
+      "Statistics",
+      "A/B Testing",
+      "Product Analytics",
+      "Data Visualization",
+      "Python"
+    ]
+  },
+  {
+    "id": 63,
+    "title": "Marketing Analyst",
+    "category": "Data Analytics",
+    "description": "Evaluate campaign and acquisition performance.",
+    "required_skills": [
+      "Google Analytics",
+      "SQL",
+      "Microsoft Excel",
+      "Statistics",
+      "Attribution Modeling",
+      "Data Visualization"
+    ]
+  },
+  {
+    "id": 64,
+    "title": "Operations Analyst",
+    "category": "Data Analytics",
+    "description": "Analyze operational performance.",
+    "required_skills": [
+      "Microsoft Excel",
+      "SQL",
+      "Power BI",
+      "Process Mapping",
+      "Statistics",
+      "Forecasting"
+    ]
+  },
+  {
+    "id": 65,
+    "title": "NLP Engineer",
+    "category": "Artificial Intelligence",
+    "description": "Build language processing systems.",
+    "required_skills": [
+      "Python",
+      "NLP",
+      "Transformers",
+      "PyTorch",
+      "Hugging Face",
+      "Scikit-learn"
+    ]
+  },
+  {
+    "id": 66,
+    "title": "Computer Vision Engineer",
+    "category": "Artificial Intelligence",
+    "description": "Develop image understanding models.",
+    "required_skills": [
+      "Python",
+      "OpenCV",
+      "PyTorch",
+      "YOLO",
+      "Computer Vision",
+      "Image Processing"
+    ]
+  },
+  {
+    "id": 67,
+    "title": "MLOps Engineer",
+    "category": "Artificial Intelligence",
+    "description": "Automate model delivery and monitoring.",
+    "required_skills": [
+      "Python",
+      "MLflow",
+      "Kubeflow",
+      "Docker",
+      "Kubernetes",
+      "CI/CD"
+    ]
+  },
+  {
+    "id": 68,
+    "title": "AI Evaluation Engineer",
+    "category": "Artificial Intelligence",
+    "description": "Evaluate AI application quality and reliability.",
+    "required_skills": [
+      "Python",
+      "Large Language Models",
+      "Statistics",
+      "Model Evaluation",
+      "Prompt Engineering",
+      "Pytest"
+    ]
+  },
+  {
+    "id": 69,
+    "title": "Research Engineer",
+    "category": "Artificial Intelligence",
+    "description": "Implement and evaluate experimental models.",
+    "required_skills": [
+      "Python",
+      "PyTorch",
+      "Deep Learning",
+      "Numerical Analysis",
+      "Git",
+      "Scientific Computing"
+    ]
+  },
+  {
+    "id": 70,
+    "title": "Data Quality Engineer",
+    "category": "Data Engineering",
+    "description": "Validate data pipelines and detect quality issues.",
+    "required_skills": [
+      "SQL",
+      "Python",
+      "Data Validation",
+      "ETL",
+      "Pytest",
+      "Data Modeling"
+    ]
+  },
+  {
+    "id": 71,
+    "title": "API Test Engineer",
+    "category": "Software Testing",
+    "description": "Verify API contracts and behavior.",
+    "required_skills": [
+      "Postman",
+      "REST Assured",
+      "REST API",
+      "SQL",
+      "API Testing",
+      "Git"
+    ]
+  },
+  {
+    "id": 72,
+    "title": "Performance Test Engineer",
+    "category": "Software Testing",
+    "description": "Measure system latency and capacity.",
+    "required_skills": [
+      "JMeter",
+      "LoadRunner",
+      "Performance Testing",
+      "HTTP",
+      "Grafana",
+      "Linux"
+    ]
+  },
+  {
+    "id": 73,
+    "title": "Mobile Test Engineer",
+    "category": "Software Testing",
+    "description": "Test mobile applications on devices.",
+    "required_skills": [
+      "Appium",
+      "Android",
+      "iOS",
+      "Automation Testing",
+      "Java",
+      "Test Case Design"
+    ]
+  },
+  {
+    "id": 74,
+    "title": "Accessibility Test Engineer",
+    "category": "Software Testing",
+    "description": "Validate accessible user experiences.",
+    "required_skills": [
+      "Accessibility",
+      "Accessibility Testing",
+      "HTML",
+      "CSS",
+      "Screen Readers",
+      "WCAG"
+    ]
+  },
+  {
+    "id": 75,
+    "title": "SDET",
+    "category": "Software Testing",
+    "description": "Develop automated quality engineering infrastructure.",
+    "required_skills": [
+      "Java",
+      "Python",
+      "Automation Testing",
+      "Playwright",
+      "CI/CD",
+      "API Testing"
+    ]
+  },
+  {
+    "id": 76,
+    "title": "Security Operations Analyst",
+    "category": "Cybersecurity",
+    "description": "Investigate and triage security alerts.",
+    "required_skills": [
+      "SIEM",
+      "SOC",
+      "Incident Response",
+      "Threat Intelligence",
+      "Network Security",
+      "Splunk"
+    ]
+  },
+  {
+    "id": 77,
+    "title": "Digital Forensics Analyst",
+    "category": "Cybersecurity",
+    "description": "Preserve and analyze digital evidence.",
+    "required_skills": [
+      "Digital Forensics",
+      "Incident Response",
+      "Linux",
+      "Wireshark",
+      "Chain of Custody",
+      "Endpoint Security"
+    ]
+  },
+  {
+    "id": 78,
+    "title": "Identity Engineer",
+    "category": "Cybersecurity",
+    "description": "Implement identity and access controls.",
+    "required_skills": [
+      "Identity Management",
+      "OAuth",
+      "OpenID Connect",
+      "SAML",
+      "Active Directory",
+      "Zero Trust"
+    ]
+  },
+  {
+    "id": 79,
+    "title": "Application Security Engineer",
+    "category": "Cybersecurity",
+    "description": "Improve software security throughout development.",
+    "required_skills": [
+      "Application Security",
+      "OWASP",
+      "Security Testing",
+      "Code Review",
+      "Threat Modeling",
+      "CI/CD"
+    ]
+  },
+  {
+    "id": 80,
+    "title": "Network Administrator",
+    "category": "Networking",
+    "description": "Operate enterprise networks.",
+    "required_skills": [
+      "TCP/IP",
+      "DNS",
+      "DHCP",
+      "VLAN",
+      "Network Monitoring",
+      "Cisco"
+    ]
+  },
+  {
+    "id": 81,
+    "title": "Wireless Network Engineer",
+    "category": "Networking",
+    "description": "Design reliable wireless connectivity.",
+    "required_skills": [
+      "Wi-Fi",
+      "RF Planning",
+      "Network Security",
+      "VLAN",
+      "Network Troubleshooting",
+      "Cisco"
+    ]
+  },
+  {
+    "id": 82,
+    "title": "Linux Administrator",
+    "category": "Cloud and DevOps",
+    "description": "Maintain Linux servers.",
+    "required_skills": [
+      "Linux",
+      "Bash",
+      "SSH",
+      "Network Administration",
+      "Systemd",
+      "Backup and Recovery"
+    ]
+  },
+  {
+    "id": 83,
+    "title": "Windows Administrator",
+    "category": "Cloud and DevOps",
+    "description": "Maintain Windows infrastructure.",
+    "required_skills": [
+      "PowerShell",
+      "Active Directory",
+      "Windows Server",
+      "DNS",
+      "Group Policy",
+      "Backup and Recovery"
+    ]
+  },
+  {
+    "id": 84,
+    "title": "iOS Developer",
+    "category": "Mobile Development",
+    "description": "Develop native Apple mobile apps.",
+    "required_skills": [
+      "Swift",
+      "SwiftUI",
+      "iOS",
+      "Xcode",
+      "REST API",
+      "Git"
+    ]
+  },
+  {
+    "id": 85,
+    "title": "React Native Developer",
+    "category": "Mobile Development",
+    "description": "Develop cross-platform mobile applications.",
+    "required_skills": [
+      "React Native",
+      "React",
+      "JavaScript",
+      "TypeScript",
+      "Expo",
+      "REST API"
+    ]
+  },
+  {
+    "id": 86,
+    "title": "Mobile UI Engineer",
+    "category": "Mobile Development",
+    "description": "Implement accessible mobile interfaces.",
+    "required_skills": [
+      "Flutter",
+      "UI Design",
+      "Accessibility",
+      "Responsive Design",
+      "Figma",
+      "Dart"
+    ]
+  },
+  {
+    "id": 87,
+    "title": "UX Researcher",
+    "category": "Design",
+    "description": "Investigate user needs and product usability.",
+    "required_skills": [
+      "User Research",
+      "Usability Testing",
+      "Information Architecture",
+      "Survey Design",
+      "Interviewing",
+      "Prototyping"
+    ]
+  },
+  {
+    "id": 88,
+    "title": "Product Designer",
+    "category": "Design",
+    "description": "Design end-to-end product experiences.",
+    "required_skills": [
+      "Figma",
+      "Design Systems",
+      "Interaction Design",
+      "Prototyping",
+      "UX Design",
+      "Accessibility"
+    ]
+  },
+  {
+    "id": 89,
+    "title": "Design Systems Engineer",
+    "category": "Design",
+    "description": "Maintain reusable design components.",
+    "required_skills": [
+      "React",
+      "TypeScript",
+      "Design Systems",
+      "CSS",
+      "Storybook",
+      "Accessibility"
+    ]
+  },
+  {
+    "id": 90,
+    "title": "Salesforce Developer",
+    "category": "Enterprise Platforms",
+    "description": "Customize Salesforce applications.",
+    "required_skills": [
+      "Salesforce",
+      "Apex",
+      "Visualforce",
+      "SOQL",
+      "REST API",
+      "Lightning Web Components"
+    ]
+  },
+  {
+    "id": 91,
+    "title": "SAP ABAP Developer",
+    "category": "Enterprise Platforms",
+    "description": "Develop SAP business application extensions.",
+    "required_skills": [
+      "SAP",
+      "SAP ABAP",
+      "SAP HANA",
+      "SQL",
+      "SAP S/4HANA",
+      "Debugging"
+    ]
+  },
+  {
+    "id": 92,
+    "title": "Power Platform Developer",
+    "category": "Enterprise Platforms",
+    "description": "Develop low-code business applications.",
+    "required_skills": [
+      "Power Apps",
+      "Power Automate",
+      "Power BI",
+      "Dataverse",
+      "REST API",
+      "DAX"
+    ]
+  },
+  {
+    "id": 93,
+    "title": "UiPath Developer",
+    "category": "Automation",
+    "description": "Automate repeatable business workflows.",
+    "required_skills": [
+      "UiPath",
+      "RPA",
+      "Workflow Automation",
+      "Process Automation",
+      "SQL",
+      "Exception Handling"
+    ]
+  },
+  {
+    "id": 94,
+    "title": "Firmware Engineer",
+    "category": "Electronics Engineering",
+    "description": "Implement and debug device firmware.",
+    "required_skills": [
+      "Embedded C",
+      "RTOS",
+      "Microcontrollers",
+      "GDB",
+      "SPI",
+      "I2C"
+    ]
+  },
+  {
+    "id": 95,
+    "title": "PCB Design Engineer",
+    "category": "Electronics Engineering",
+    "description": "Design and validate printed circuit boards.",
+    "required_skills": [
+      "PCB Design",
+      "KiCad",
+      "Altium Designer",
+      "Circuit Design",
+      "Signal Integrity",
+      "Analog Electronics"
+    ]
+  },
+  {
+    "id": 96,
+    "title": "FPGA Engineer",
+    "category": "Electronics Engineering",
+    "description": "Implement and verify programmable logic.",
+    "required_skills": [
+      "FPGA",
+      "Verilog",
+      "VHDL",
+      "Digital Electronics",
+      "Timing Analysis",
+      "Simulation"
+    ]
+  },
+  {
+    "id": 97,
+    "title": "PLC Engineer",
+    "category": "Robotics",
+    "description": "Develop industrial control programs.",
+    "required_skills": [
+      "PLC",
+      "SCADA",
+      "HMI",
+      "Siemens TIA Portal",
+      "Industrial Automation",
+      "Control Systems"
+    ]
+  },
+  {
+    "id": 98,
+    "title": "GIS Analyst",
+    "category": "Data Analytics",
+    "description": "Analyze geographic datasets and maps.",
+    "required_skills": [
+      "GIS",
+      "QGIS",
+      "ArcGIS",
+      "Spatial Analysis",
+      "PostGIS",
+      "Cartography"
+    ]
+  },
+  {
+    "id": 99,
+    "title": "Game Developer",
+    "category": "Software Development",
+    "description": "Implement interactive game mechanics.",
+    "required_skills": [
+      "Unity",
+      "C#",
+      "Game Physics",
+      "Game Design",
+      "Git",
+      "3D Modeling"
+    ]
+  },
+  {
+    "id": 100,
+    "title": "Graphics Programmer",
+    "category": "Software Development",
+    "description": "Develop rendering and graphics software.",
+    "required_skills": [
+      "C++",
+      "OpenGL",
+      "Vulkan",
+      "Shader Programming",
+      "Linear Algebra",
+      "Git"
+    ]
+  }
+]
